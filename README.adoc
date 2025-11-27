@@ -32,6 +32,7 @@ cp ${HOME}/opennms-config-workspace/citrix/events/*.xml ${OPENNMS_HOME}/etc/even
 [source, bash]
 ----
 cp ${HOME}/opennms-config-workspace/citrix/datacollection/*.xml ${OPENNMS_HOME}/etc/datacollection
+cp ${HOME}/opennms-config-workspace/citrix/resource-types.d/*.xml ${OPENNMS_HOME}/etc/resource-types.d
 ----
 
 .Include in datacollection-config.xml
